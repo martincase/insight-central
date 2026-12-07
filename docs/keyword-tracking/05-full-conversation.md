@@ -451,3 +451,29 @@ Two side effects of sending it:
 
 Have you transferred absolutely everything? I wanted to have full context that you have above.
 
+---
+
+## 16. Claude
+
+No, the first handover was a summary plus the four drafts. I've now put the full record on the branch and told the Passport thread where it is.
+
+What the thread can now read, in `docs/keyword-tracking/` on `claude/friendly-meitner-ajynnl`:
+
+- **`05-full-conversation.md`**: every message you wrote and every reply I gave, word for word and in order, up to the screenshot message. That includes your original idea, the first-principles discussion, the summary for the council, your full council findings message and the Passport tie-in.
+- **`00-handover-to-passport.md`**: the structured handover.
+- **The four drafts**: plan, build spec, trial plan, assumptions and checks.
+- **`assets/`**: the council PDF and the infographic (image and source).
+
+What is still not there:
+- **Raw query output.** The database results I looked at are not exported, only the figures I quoted from them.
+- **My working between replies.** The export holds what was said, not the intermediate checks.
+- **This last exchange** about whether everything was transferred.
+
+The thread has to fetch the branch to see any of this; the message I sent only points to it. It also won't act until you tell it to, since the message arrives marked as coming from another session.
+
+---
+
+## 17. Martin
+
+Can you package everything into a zip file that I can just download here and pass that thread, because your messages in that thread aren't going through? Basically, give me some text that I can paste in. I really do need you to pass everything you have here.
+
